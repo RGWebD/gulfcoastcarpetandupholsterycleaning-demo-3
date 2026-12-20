@@ -1,0 +1,26 @@
+# Gulf Coast Carpet and Upholstery Cleaning
+
+Family-owned carpet, upholstery, tile and grout cleaning company in Fort Myers, Florida, owned by Chris and Kelly Hildenbrand. Carpet cleaning since 2004. Serves Fort Myers, Lee County and Collier County, residential and commercial.
+
+## Contact
+- Phone: (239) 482-6663
+- Email: gulfcoastcarpetcleaning@comcast.net
+- Address: 13300-56 S Cleveland Ave #218, Fort Myers, FL 33907
+- Scheduling: 24-hour appointment scheduling
+- Google: https://www.google.com/maps?cid=17704487993703747143
+
+## Services
+- Carpet and area rug cleaning (hot water extraction, truck-mounted)
+- Carpet repair and stretching
+- Upholstery and fabric cleaning
+- Mattress cleaning
+- Carpet and upholstery protectant (Scotch Guard)
+- Stain, pet odor and spot removal; wax and gum removal; deodorizing
+- Tile and grout cleaning (ceramic, porcelain, natural stone, marble) and grout sealing
+- Home watch service for vacant homes
+
+## Pages
+- https://rgwebd.github.io/gulfcoastcarpetandupholsterycleaning-demo-3/
+- https://rgwebd.github.io/gulfcoastcarpetandupholsterycleaning-demo-3/services.html
+- https://rgwebd.github.io/gulfcoastcarpetandupholsterycleaning-demo-3/gallery.html
+- https://rgwebd.github.io/gulfcoastcarpetandupholsterycleaning-demo-3/contact.html

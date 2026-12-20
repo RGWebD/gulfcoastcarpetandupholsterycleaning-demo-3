@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rgwebd.github.io/gulfcoastcarpetandupholsterycleaning-demo-3/sitemap.xml
