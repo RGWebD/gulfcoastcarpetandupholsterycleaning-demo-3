@@ -237,3 +237,7 @@ textarea{min-height:90px;resize:vertical}
 .card .im svg{width:100%;height:100%;display:block;transition:transform .8s}
 .card:hover .im svg{transform:scale(1.06)}
 .hero-bg.grad{background:radial-gradient(circle at 80% 20%,rgba(63,193,201,.45),transparent 50%),radial-gradient(circle at 15% 90%,rgba(246,196,69,.28),transparent 45%),linear-gradient(135deg,#062a36,#0f6f86)}
+img{height:auto}
+html,body{overflow-x:clip}
+@media (max-width:760px){.links{visibility:hidden}.links.open{visibility:visible}}
+@media (max-width:760px){.nav,.nav.solid{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(6,42,54,.97)}}

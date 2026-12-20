@@ -240,3 +240,4 @@ textarea{min-height:90px;resize:vertical}
 img{height:auto}
 html,body{overflow-x:clip}
 @media (max-width:760px){.links{visibility:hidden}.links.open{visibility:visible}}
+@media (max-width:760px){.nav,.nav.solid{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(6,42,54,.97)}}
