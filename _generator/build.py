@@ -41,7 +41,7 @@ def head(title, desc, page, hero_preload=None, intro=False):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
-<script type="application/ld+json">{json.dumps(ld)}<\/script>
+<script type="application/ld+json">{json.dumps(ld)}</script>
 </head>
 <body>
 '''
@@ -67,7 +67,7 @@ def footer():
 </div><div class="cp"><span>&copy; 2026 {NAME}</span><span>Residential &amp; Commercial &middot; Carpet Cleaning since 2004</span></div></div></footer>
 <div class="callbar"><a class="c1" href="{TEL}">Call {PHONE}</a><a class="c2" href="contact.html">Request service</a></div>
 <div class="pill">Design preview by RGWebD <button aria-label="Dismiss">&times;</button></div>
-<script src="assets/site.js"><\/script>
+<script src="assets/site.js"></script>
 </body></html>'''
 
 def img(k, alt, cls=""):
